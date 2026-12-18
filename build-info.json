@@ -1,0 +1,12 @@
+{
+  "app": "Свой FC Cup",
+  "version": "0.1.0",
+  "build": "standalone-html",
+  "date": "2026-12-18",
+  "publication": false,
+  "dataset": "fc27.2",
+  "teams": 637,
+  "file": "index.html",
+  "bytes": 5776888,
+  "sha256": "AF46B62038361AD734882E6CE0178F70274839E12C85F27ACA4247DD8F94FFA8"
+}
