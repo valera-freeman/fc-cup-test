@@ -3,11 +3,11 @@
   "version": "0.1.0",
   "build": "standalone-html",
   "date": "2026-12-19",
-  "builtAt": "2026-12-19T11:33:50.587Z",
+  "builtAt": "2026-12-19T11:35:20.201Z",
   "publication": false,
   "dataset": "fc27.2",
   "teams": 637,
   "file": "index.html",
-  "bytes": 5794706,
-  "sha256": "6126CB8DD68F16E29B92CC04181F323C3CAB41E5760ACDDF2CB3CDC979738B5F"
+  "bytes": 5786752,
+  "sha256": "F59E58E898120EF061F4E9AC41B837B1732BA8133BE2696A32AF5FC591E0695A"
 }
