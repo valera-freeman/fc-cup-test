@@ -2,12 +2,12 @@
   "app": "Свой FC Cup",
   "version": "0.1.0",
   "build": "standalone-html",
-  "date": "2026-12-18",
-  "builtAt": "2026-12-18T16:30:55.659Z",
+  "date": "2026-12-19",
+  "builtAt": "2026-12-19T08:58:58.353Z",
   "publication": false,
   "dataset": "fc27.2",
   "teams": 637,
   "file": "index.html",
-  "bytes": 5784163,
-  "sha256": "863CC11B1F2B892EBE646D7C2E4D4B01ACED133D7FEB5C7D4B9CDAA4263127BA"
+  "bytes": 5784051,
+  "sha256": "BAF2C5792511AA639371D8EA789855D2F07AA55901F6078CC716156040F8738C"
 }
